@@ -80,3 +80,15 @@ if [ ! -d "$dest/MP-RIR" ]; then
   # MP-RIR Dataset
   get_mprir.sh "$dest"
 fi
+
+if [ ! -d $dest/SRIRACHA ]; then
+  echo "Downloading SRIRACHA dataset..."
+  get_sriracha.sh $dest/SRIRACHA
+  echo "Download finished."
+fi
+
+if [ ! -d $dest/SoundCam ]; then
+  echo "Downloading SoundCam dataset..."
+  get_soundcam.sh $dest/SoundCam
+  echo "Download finished."
+fi
