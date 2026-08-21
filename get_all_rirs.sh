@@ -8,6 +8,9 @@ dest=$(echo $1 | sed 's:/*$::')
 cleandir=true
 export PATH=$(pwd):$PATH
 
+# Some helper scripts may be checked out without the executable bit
+chmod +x "$(dirname "$0")"/get_*.sh
+
 if [ ! -d $dest/OPENAIR ]; then
   echo "Downloading OpenAIR dataset..."
   get_openair.sh $dest
