@@ -1,9 +1,9 @@
 # room-impulse-responses
-A list of publicly available acoustic/room impulse response (AIR/RIR) datasets. Currently this repo only tracks real-world recorded room impulse responses. Datasets included here may contain other data (e.g., speech, noise) in addition to RIRs. But this repo only describes the datasets about their RIR contents below. While there may be other webpages (if not outdated) that list some of the RIR datasets, this repo provides a brief description about the content of each dataset so you don't have to download and inspect them one by one before realizing it is not what you desire.
+A list of publicly available acoustic/room impulse response (AIR/RIR) datasets. Only real-world recorded RIRs are tracked here. Some datasets also contain other data (e.g., speech, noise), but the descriptions below cover their RIR content only. Unlike other (often outdated) lists, each entry briefly describes the dataset's content, so you don't have to download and inspect datasets one by one to find what you need.
 
-This repo also provides some scripts for downloading datasets if possible. Some dataset may require registration to download, which we may not provide download links directly. Only rows marked with a :heavy_check_mark: are directly downloadable by running `./get_all_rirs.sh [destination folder]`.
+Download scripts are provided where possible; datasets that require registration may not be linked directly. Rows marked with a :heavy_check_mark: can be downloaded by running `./get_all_rirs.sh [destination folder]`.
 
-For getting spatial RIRs in ambisonic format (i.e., `.sofa`), please refer to [another dedicated website](https://www.sofaconventions.org/mediawiki/index.php/SOFA_(Spatially_Oriented_Format_for_Acoustics)).
+For spatial RIRs in ambisonic format (i.e., `.sofa`), see [this dedicated website](https://www.sofaconventions.org/mediawiki/index.php/SOFA_(Spatially_Oriented_Format_for_Acoustics)).
 
 | Name |  Content          | Year | Paper/Document   | License | In script |
 | :----------------- | :------------- | :----- | :----- | :----- | :-----: |
@@ -29,7 +29,7 @@ For getting spatial RIRs in ambisonic format (i.e., `.sofa`), please refer to [a
 | [RWCP Sound Scene Database](http://research.nii.ac.jp/src/en/RWCP-SSD.html) | 143 multi-channel RIRs recorded in 14 rooms | 2000 | [Sound scene data collection in real acoustical environments](https://www.jstage.jst.go.jp/article/ast1980/20/3/20_3_225/_article) | [Custom](http://research.nii.ac.jp/src/en/RWCP-SSD.html) | :heavy_check_mark:
 
 # Contribute
-Collecting real-world impulse responses is not easy. This repo tries to keep up with new real-world datasets available through volunteers. If you know publicly available datasets that are not listed here, you are welcome to create a pull request by adding a new entry to the list (and optionally the script to download & organize it). When writing the description, please highlight how many IRs and environments and what channel format are invovled in this dataset.
+Collecting real-world impulse responses is not easy, and this list is kept up to date by volunteers. If you know a publicly available dataset not listed here, please open a pull request adding an entry (and optionally a script to download & organize it). In the description, state the number of IRs, the environments, and the channel format.
 
 # Reference
-Please properly cite whichever datasets you use in your paper. It would be great if you can also provide a link to this page (e.g., as a footnote, not a citation) so that others may find it useful.
+Please properly cite the datasets you use in your paper. A link to this page (e.g., as a footnote, not a citation) is also appreciated so that others may find it.
