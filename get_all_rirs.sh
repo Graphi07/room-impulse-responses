@@ -95,3 +95,9 @@ if [ ! -d $dest/SoundCam ]; then
   get_soundcam.sh $dest/SoundCam
   echo "Download finished."
 fi
+
+if [ ! -d $dest/OK5 ]; then
+  echo "Downloading OK5 dataset..."
+  get_ok5.sh $dest/OK5
+  echo "Download finished."
+fi
